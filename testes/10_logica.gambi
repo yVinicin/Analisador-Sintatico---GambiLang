@@ -1,0 +1,32 @@
+@ TESTE 01
+print idade > 10 AND idade < 20;
+
+@ TESTE 02
+print idade > 10 OR idade < 20;
+
+@ TESTE 03
+print idade > 10 AND idade < 20 OR idade == 30;
+
+@ TESTE 04
+print idade > 10 OR;
+
+@ TESTE 05
+print idade > 10 AND;
+
+@ TESTE 06
+print OR idade > 10;
+
+@ TESTE 07
+print AND idade > 10;
+
+@ TESTE 08
+print idade > 10 AND OR idade < 20;
+
+@ TESTE 09
+print idade > 10 OR OR idade < 20;
+
+@ TESTE 10
+print idade > 10 AND AND idade < 20;
+
+@ TESTE 11
+print idade > 10 OR AND idade < 20;

@@ -1,0 +1,32 @@
+@ TESTE 01
+abc;
+
+@ TESTE 02
+123;
+
+@ TESTE 03
+"texto";
+
+@ TESTE 04
+true;
+
+@ TESTE 05
+false;
+
+@ TESTE 06
++;
+
+@ TESTE 07
+*;
+
+@ TESTE 08
+?;
+
+@ TESTE 09
+@;
+
+@ TESTE 10
+#;
+
+@ TESTE 11
+!!!;

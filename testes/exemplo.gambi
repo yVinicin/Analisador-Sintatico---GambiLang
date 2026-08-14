@@ -1,0 +1,43 @@
+@ Este código cobre todas as primitivas da linguagem
+
+@ Declarações e Atribuições
+int idade <- 25;
+real altura <- 1.75;
+bool programador <- true;
+str nome <- "Joao";
+str cidade;
+
+@ Entrada e Saída
+print "Bem-vindo ao programa GambiLang!";
+print "Qual a sua cidade?";
+read cidade;
+
+@ Estrutura de Decisão (if-else)
+if (idade >= 18) [
+    print nome;
+    print " é maior de idade.";
+] else [
+    print nome;
+    print " é menor de idade.";
+]
+
+@ Estrutura de Repetição (while)
+int contador <- 0;
+while (contador < 3) [
+    print "Contador no while: ";
+    print contador;
+    contador <- contador + 1;
+]
+
+@ Estrutura de Repetição (for)
+@ Sintaxe: for (var, inicio..fim, passo)
+for (i, 0..2, 1) [
+    print "Contador no for: ";
+    print i;
+]
+
+@ Expressões Complexas
+real calculo <- (10.5 + 5.5) * 2.0 / 4.0;
+bool testeLogico <- (idade > 20) AND (altura < 2.0) OR (programador = false);
+
+print "Fim do programa!";

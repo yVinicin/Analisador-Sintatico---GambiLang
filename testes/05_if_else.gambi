@@ -1,0 +1,81 @@
+@ TESTE 01
+if (idade >= 18) [
+    print idade;
+]
+
+@ TESTE 02
+if idade >= 18 [
+    print idade;
+]
+
+@ TESTE 03
+if (idade >= 18 [
+    print idade;
+]
+
+@ TESTE 04
+if () [
+    print idade;
+]
+
+@ TESTE 05
+if (idade >= 18)
+
+
+@ TESTE 06
+if (idade >= 18) print idade;
+
+@ TESTE 07
+if (idade >= 18)
+    print idade;
+]
+
+@ TESTE 08
+if (idade >= 18) [
+    print idade;
+
+@ TESTE 09
+if (idade >=) [
+    print idade;
+]
+
+@ TESTE 10
+if (>= idade 18) [
+    print idade;
+]
+
+@ TESTE 11
+if (idade >= 18 < 30) [
+    print idade;
+]
+
+@ TESTE 12
+if (idade 18) [
+    print idade;
+]
+
+@ TESTE 13
+if (idade >= 18) [
+    print idade;
+] else [
+    print "menor";
+]
+
+@ TESTE 14
+if (idade >= 18) [
+    print idade;
+] else
+
+@ TESTE 15
+else [
+    print idade;
+]
+
+@ TESTE 16
+if (idade >= 18) [
+    print idade;
+] else [
+    print "menor";
+] else [
+    print "outro";
+]

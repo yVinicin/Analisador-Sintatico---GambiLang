@@ -1,0 +1,41 @@
+@ TESTE 01
+print 25;
+
+@ TESTE 02
+print "Joao";
+
+@ TESTE 03
+print true;
+
+@ TESTE 04
+print idade;
+
+@ TESTE 05
+print;
+
+@ TESTE 06
+print idade 25;
+
+@ TESTE 07
+print idade +;
+
+@ TESTE 08
+print idade + + 25;
+
+@ TESTE 09
+print (idade + 10;
+
+@ TESTE 10
+print idade + 10);
+
+@ TESTE 11
+print ();
+
+@ TESTE 12
+print idade OR;
+
+@ TESTE 13
+print idade AND;
+
+@ TESTE 14
+print + idade;

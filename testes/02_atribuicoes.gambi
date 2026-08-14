@@ -1,0 +1,35 @@
+@ TESTE 01
+idade <- 25;
+
+@ TESTE 02
+<- 25;
+
+@ TESTE 03
+idade <-;
+
+@ TESTE 04
+idade = 25;
+
+@ TESTE 05
+idade == 25;
+
+@ TESTE 06
+idade > 25;
+
+@ TESTE 07
+idade < 25;
+
+@ TESTE 08
+idade >= 25;
+
+@ TESTE 09
+idade <= 25;
+
+@ TESTE 10
+idade != 25;
+
+@ TESTE 11
+idade <- 10 <- 20;
+
+@ TESTE 12
+idade <- outra;

@@ -1,0 +1,50 @@
+<programa>              ::= <lista_comandos>
+
+<lista_comandos>        ::= <comando> <lista_comandos> | ε
+
+<comando>               ::= <declaracao> ";" | <atribuicao> ";" | <comando_if> | <comando_while> | <comando_for> | <comando_print> ";" | <comando_read> ";"
+
+<tipo>                  ::= "int" | "real" | "bool" | "str"
+
+<declaracao>            ::= <tipo> ID <declaracao_opcional>
+<declaracao_opcional>   ::= "<-" <expressao> | ε
+
+<atribuicao>            ::= ID "<-" <expressao>
+
+<bloco>                 ::= "[" <lista_comandos> "]"
+
+<comando_if>            ::= "if" "(" <expressao_logica> ")" <bloco> <comando_else>
+<comando_else>          ::= "else" <bloco>  | ε
+
+<comando_while>         ::= "while" "(" <expressao_logica> ")" <bloco>
+
+<comando_for>           ::= "for" "(" ID "," <expressao_aritmetica> ".." <expressao_aritmetica> <passo_for> ")" <bloco>
+<passo_for>             ::= "," <expressao_aritmetica> | ε
+
+<comando_print>         ::= "print" <expressao>
+
+<comando_read>          ::= "read" ID
+
+--- Expressões e Precedência de Operadores ---
+
+<expressao>             ::= <expressao_logica>
+
+<expressao_logica>      ::= <termo_logico> <expressao_logica_linha>
+<expressao_logica_linha>::= "OR" <termo_logico> <expressao_logica_linha> | ε
+
+<termo_logico>          ::= <fator_logico> <termo_logico_linha>
+<termo_logico_linha>    ::= "AND" <fator_logico> <termo_logico_linha> | ε
+
+<fator_logico>          ::= <expressao_relacional>
+
+<expressao_relacional>  ::= <expressao_aritmetica> <op_relacional> <expressao_aritmetica> | <expressao_aritmetica>
+
+<op_relacional>         ::= "=" | "!=" | ">" | "<" | ">=" | "<="
+
+<expressao_aritmetica>  ::= <termo_aritmetico> <expressao_aritmetica_linha>
+<expressao_aritmetica_linha> ::= "+" <termo_aritmetico> <expressao_aritmetica_linha>     | "-" <termo_aritmetico> <expressao_aritmetica_linha>     | ε
+
+<termo_aritmetico>      ::= <fator_aritmetico> <termo_aritmetico_linha>
+<termo_aritmetico_linha>::= "*" <fator_aritmetico> <termo_aritmetico_linha> | "/" <fator_aritmetico> <termo_aritmetico_linha> | ε
+
+<fator_aritmetico>      ::= ID  | LITERAL_INT  | LITERAL_REAL  | LITERAL_STR  | "true"  | "false"  | "(" <expressao> ")"

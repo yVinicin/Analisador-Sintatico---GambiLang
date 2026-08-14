@@ -1,0 +1,35 @@
+@ Este é um comentário de linha única 
+ 
+idade <- 25; 
+real altura <- 1.75; 
+bool programador <- true; 
+str nome <- "Joao"; 
+ 
+print "Bem-vindo ao programa GambiLang!"; 
+ 
+if (idade >= 18) [ 
+     print idade; 
+    	print "é maior de idade."; 
+] else [ 
+     print idade; 
+    	print " é menor de idade."; 
+] 
+ 
+int contador <- 3;
+while (contador < 3) [ 
+     print "Contador no while: "; 
+     print contador; 
+     contador <- contador + 1; 
+] 
+ 
+for (i, 0..2, 1) [ 
+     print "Contador no for: "; 
+     print i; 
+] 
+ 
+str cidade <- "Londrina"; 
+print "Qual a sua cidade?"; 
+read cidade; 
+print "Você mora em "; 
+
+print (90 > 90) OR (34 > 30); 

@@ -1,0 +1,36 @@
+@ TESTE 01
+while (idade < 10) [
+    print idade;
+]
+
+@ TESTE 02
+while idade < 10 [
+    print idade;
+]
+
+@ TESTE 03
+while (idade < 10 [
+    print idade;
+]
+
+@ TESTE 04
+while () [
+    print idade;
+]
+
+@ TESTE 05
+while (idade < 10)
+
+@ TESTE 06
+while (idade < 10)
+    print idade;
+]
+
+@ TESTE 07
+while (idade < 10) [
+    print idade;
+
+@ TESTE 08
+while (idade <) [
+    print idade;
+]

@@ -1,0 +1,33 @@
+@ TESTE 01
+]
+
+@ TESTE 02
+]]
+
+@ TESTE 03
+[
+
+@ TESTE 04
+[[
+
+@ TESTE 05
+if (true) [
+    print 10;
+]]
+
+@ TESTE 06
+if (true) [
+    print 10;
+
+@ TESTE 07
+if (true) [
+    while (true) [
+        print 10;
+]
+
+@ TESTE 08
+if (true) [
+    while (true) [
+        print 10;
+]
+]

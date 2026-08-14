@@ -1,0 +1,15 @@
+@ Exemplo com erros para testar o modo pânico
+
+int a <- 10
+int b <- 20; @ Faltou ponto e vírgula na linha anterior
+
+if (a > b [ @ Faltou fechar parênteses
+    print "Erro aqui";
+]
+
+while a < 10) [ @ Faltou abrir parênteses
+    print a;
+    a <- a + 1;
+]
+
+print "Continuando após erros";

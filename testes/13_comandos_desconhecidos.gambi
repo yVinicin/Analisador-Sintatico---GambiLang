@@ -1,0 +1,36 @@
+@ TESTE 01
+function teste() [
+]
+
+@ TESTE 02
+return 10;
+
+@ TESTE 03
+switch (idade) [
+]
+
+@ TESTE 04
+case 10:
+
+@ TESTE 05
+break;
+
+@ TESTE 06
+continue;
+
+@ TESTE 07
+do [
+]
+
+@ TESTE 08
+repeat [
+]
+
+@ TESTE 09
+input idade;
+
+@ TESTE 10
+write idade;
+
+@ TESTE 11
+println idade;

@@ -1,0 +1,76 @@
+@ TESTE 01
+for (i, 0..10, 1) [
+    print i;
+]
+
+@ TESTE 02
+for (, 0..10, 1) [
+    print i;
+]
+
+@ TESTE 03
+for (i 0..10, 1) [
+    print i;
+]
+
+@ TESTE 04
+for (i, ..10, 1) [
+    print i;
+]
+
+@ TESTE 05
+for (i, 0, 10, 1) [
+    print i;
+]
+
+@ TESTE 06
+for (i, 0.., 1) [
+    print i;
+]
+
+@ TESTE 07
+for (i, 0..10,) [
+    print i;
+]
+
+@ TESTE 08
+for (i, 0..10, 1, 2) [
+    print i;
+]
+
+@ TESTE 09
+for (i, 0..10, 1 [
+    print i;
+]
+
+@ TESTE 10
+for i, 0..10, 1) [
+    print i;
+]
+
+@ TESTE 11
+for (i, 0..10, 1)
+
+@ TESTE 12
+for (i, 0..10, 1)
+    print i;
+]
+
+@ TESTE 13
+for (i, 0..10, 1) [
+    print i;
+
+@ TESTE 14
+for (i, "zero"..10, 1) [
+    print i;
+]
+
+@ TESTE 15
+for (i, 0.."dez", 1) [
+    print i;
+]
+
+@ TESTE 16
+for (i, 0..10, "um") [
+    print i;
+]

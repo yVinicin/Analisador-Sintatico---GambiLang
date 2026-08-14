@@ -1,0 +1,17 @@
+@ TESTE 01
+int idade 25;
+print "Depois do erro 1";
+real altura <-;
+print "Depois do erro 2";
+if (idade >=) [
+    print idade;
+]
+print "Depois do erro 3";
+while (idade < 10 [
+    print idade;
+]
+print "Depois do erro 4";
+for (i, 0..10, ) [
+    print i;
+]
+print "Fim";

@@ -1,0 +1,28 @@
+@ TESTE 01
+if (a > b) [
+    if (i = 10) [
+        print "A";
+]
+
+@ TESTE 02
+if (a) [
+    while (a) [
+        print "A";
+]
+
+@ TESTE 03
+while (a) [
+    for (i, 0..10, 1) [
+        print i;
+]
+
+@ TESTE 04
+if (a) [
+    while (a) [
+        for (i, 0..10, 1) [
+            if (i > 5) [
+                print i;
+            ]
+        ]
+    ]
+]

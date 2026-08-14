@@ -1,0 +1,35 @@
+@ TESTE 01
+else [
+    print "erro";
+]
+
+@ TESTE 02
+else
+
+@ TESTE 03
+else (true) [
+    print "erro";
+]
+
+@ TESTE 04
+else true [
+    print "erro";
+]
+
+@ TESTE 05
+if (true) [
+    print "A";
+] else [
+    print "B";
+] else [
+    print "C";
+]
+
+@ TESTE 06
+else [
+    print "A";
+]
+
+if (true) [
+    print "B";
+]

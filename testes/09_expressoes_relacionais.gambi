@@ -1,0 +1,37 @@
+@ TESTE 01
+print idade > 10;
+
+@ TESTE 02
+print idade >= 10;
+
+@ TESTE 03
+print idade < 10;
+
+@ TESTE 04
+print idade <= 10;
+
+@ TESTE 05
+print idade = 10;
+
+@ TESTE 06
+print idade != 10;
+
+@ TESTE 07
+print idade >;
+
+@ TESTE 08
+print > idade;
+
+@ TESTE 09
+print idade > 10 < 20;
+
+@ TESTE 10
+print idade >= <= 20;
+
+@ TESTE 11
+print idade 10 20;
+
+@ TESTE 12
+if (idade >=) [
+    print idade;
+]

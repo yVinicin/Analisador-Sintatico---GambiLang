@@ -1,0 +1,62 @@
+@ TESTE 01
+idade <- 10 + 20;
+
+@ TESTE 02
+idade <- 10 - 20;
+
+@ TESTE 03
+idade <- 10 * 20;
+
+@ TESTE 04
+idade <- 10 / 20;
+
+@ TESTE 05
+idade <- 10 + 20 * 30;
+
+@ TESTE 06
+idade <- (10 + 20) * 30;
+
+@ TESTE 07
+idade <- -10;
+
+@ TESTE 08
+idade <- +10;
+
+@ TESTE 09
+idade <- idade + altura;
+
+@ TESTE 10
+idade <- 10 +;
+
+@ TESTE 11
+idade <- 10 *;
+
+@ TESTE 12
+idade <- 10 /;
+
+@ TESTE 13
+idade <- 10 + * 5;
+
+@ TESTE 14
+idade <- 10 * + 5;
+
+@ TESTE 15
+idade <- 10 20;
+
+@ TESTE 16
+idade <-;
+
+@ TESTE 17
+idade <- ();
+
+@ TESTE 18
+idade <- (10 + 5;
+
+@ TESTE 19
+idade <- 10 + 5);
+
+@ TESTE 20
+idade <- ((10 + 5);
+
+@ TESTE 21
+idade <- (((10 + 5)));

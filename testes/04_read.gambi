@@ -1,0 +1,20 @@
+@ TESTE 01
+read idade;
+
+@ TESTE 02
+read;
+
+@ TESTE 03
+read 10;
+
+@ TESTE 04
+read "idade";
+
+@ TESTE 05
+read true;
+
+@ TESTE 06
+read idade nome;
+
+@ TESTE 07
+read idade

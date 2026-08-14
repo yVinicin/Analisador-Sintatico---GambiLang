@@ -1,0 +1,30 @@
+@ TESTE 01
+int idade <- 20
+
+@ TESTE 02
+real altura <- 1.75
+
+@ TESTE 03
+bool ativo <- true
+
+@ TESTE 04
+str nome <- "Joao"
+
+@ TESTE 05
+idade <- 30
+
+@ TESTE 06
+print idade
+
+@ TESTE 07
+read idade
+
+@ TESTE 08
+if (idade > 18) [
+    print idade
+]
+
+@ TESTE 09
+int idade <- 20
+print idade
+idade <- idade + 1
